@@ -143,7 +143,7 @@ a { color: inherit; text-decoration: none; }
 
 .gallery-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 14px;
 }
 
@@ -187,7 +187,7 @@ a { color: inherit; text-decoration: none; }
 
 .services-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 2.5rem;
   max-width: 1200px;
   margin: 0 auto;
@@ -380,14 +380,13 @@ a { color: inherit; text-decoration: none; }
   .site-nav { gap: 1.4rem; flex-wrap: wrap; }
   .hero { grid-template-columns: 1fr; padding: 0 1.5rem 3rem; }
   .hero-copy { padding: 2.5rem 0 0; }
-  .gallery-grid { grid-template-columns: repeat(2, 1fr); }
   .services, .about { padding: 3rem 1.5rem; }
-  .services-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+  .services-grid { gap: 2rem; }
   .site-footer { grid-template-columns: 1fr; text-align: center; padding: 2.5rem 1.5rem; }
   .footer-right { text-align: center; }
   .field-row { grid-template-columns: 1fr; gap: 0; }
 }
 
-@media (max-width: 480px) {
-  .services-grid { grid-template-columns: 1fr; }
+@media (max-width: 600px) {
+  .gallery-grid, .services-grid { grid-template-columns: 1fr; }
 }
